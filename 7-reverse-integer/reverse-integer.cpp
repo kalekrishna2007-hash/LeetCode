@@ -6,10 +6,10 @@ public:
         while(x!=0){
             int digit = x%10;
             x = x/10;
-            if(revx > INT_MAX/10 || revx == INT_MAX && digit>7 ){
+            if(revx > INT_MAX/10 ){
                 return 0;
             }
-            if(revx < INT_MIN/10 || revx == INT_MIN && digit<-8 ){
+            if(revx < INT_MIN/10){
                 return 0;
 
             }
